@@ -1,0 +1,12 @@
+node_modules/
+dist/
+storybook-static/
+playwright-report/
+test-results/
+target/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store

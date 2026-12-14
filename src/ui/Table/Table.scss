@@ -1,0 +1,58 @@
+@use '../../styles/tokens' as *;
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: $surface;
+
+  th,
+  td {
+    text-align: left;
+    padding: $space-3;
+    border-bottom: 1px solid $border;
+    vertical-align: middle;
+  }
+
+  th {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: $text-muted;
+    font-weight: 600;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  &--compact {
+    font-size: 0.85rem;
+
+    th,
+    td {
+      padding: $space-2;
+    }
+  }
+}
+
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-3;
+  margin-top: $space-5;
+  color: $text-muted;
+  font-size: 0.9rem;
+}
+.table--framed { border: 1px solid $border; box-shadow: $shadow; }
+@media print { .table { display: none; } }

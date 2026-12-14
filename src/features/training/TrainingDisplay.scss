@@ -1,0 +1,42 @@
+@use '../../styles/tokens' as *;
+
+.session-chip {
+  display: inline-flex;
+  gap: $space-2;
+  align-items: center;
+  padding: $space-2 $space-3;
+  border: 1px solid $accent;
+  border-radius: 999px;
+  color: $accent-dark;
+  text-decoration: none;
+  font-size: 0.85rem;
+
+  &:hover {
+    background: $accent-soft;
+  }
+
+  &--full {
+    border-color: $border;
+    color: $text-muted;
+  }
+}
+
+.certificate {
+  margin-top: $space-6;
+  text-align: center;
+
+  .card {
+    border: 3px double $accent;
+    padding: $space-6;
+  }
+
+  p {
+    max-width: 560px;
+    margin: $space-3 auto;
+  }
+
+  .row {
+    justify-content: center;
+  }
+}
+@media print { .certificate .row { display: none; } }
